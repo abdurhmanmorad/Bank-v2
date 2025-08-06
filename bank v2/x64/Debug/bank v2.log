@@ -1,0 +1,6 @@
+﻿  bank v2.cpp
+C:\Users\abood\Desktop\bank v2\bank v2\bank v2.cpp(35,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\abood\Desktop\bank v2\bank v2\bank v2.cpp(453,1): warning C4715: 'DeleteClientByAccountNumber': not all control paths return a value
+C:\Users\abood\Desktop\bank v2\bank v2\bank v2.cpp(524,1): warning C4715: 'DepositBalanceToClientByAccountNumber': not all control paths return a value
+C:\Users\abood\Desktop\bank v2\bank v2\bank v2.cpp(493,1): warning C4715: 'UpdateClientByAccountNumber': not all control paths return a value
+  bank v2.vcxproj -> C:\Users\abood\Desktop\bank v2\x64\Debug\bank v2.exe
